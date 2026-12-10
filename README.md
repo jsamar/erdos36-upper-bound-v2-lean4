@@ -35,7 +35,7 @@ In `Solution.lean`, matching `Challenge.lean` and `comparator.json` verbatim, we
 lake build Solution
 ```
 
-Verified by Lean 4.36.0, `comparator`, and `nanoda` under standard axioms `[propext, Classical.choice, Quot.sound]` only.
+Verified by Lean 4.36.0's kernel, `comparator`, and `con-leche` under standard axioms `[propext, Classical.choice, Quot.sound]` only. In Palomar's recorded mechanical verification run, Comparator and Lean's kernel accepted the solution, `con-leche` accepted the proof export, and `nanoda` timed out on the large proof export.
 
 ## License
 
