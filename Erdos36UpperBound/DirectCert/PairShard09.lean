@@ -1,0 +1,24 @@
+module
+
+public import Erdos36UpperBound.DirectConv
+public import Erdos36UpperBound.DirectCert.PairShard05
+public import Erdos36UpperBound.DirectData.A09
+public import Erdos36UpperBound.DirectData.B11
+
+@[expose] public section
+
+namespace Erdos36UpperBound.DirectCert
+open Erdos36UpperBound Erdos36UpperBound.DirectData
+set_option maxHeartbeats 0
+
+theorem pair_063 : verifyBlockPair A_063 B_083 126 1125899906842624 16 = some 68501113791506494823 := by decide +kernel
+theorem pair_064 : verifyBlockPair A_064 B_082 126 1125899906842624 16 = some 50208522150652480333 := by decide +kernel
+theorem pair_065 : verifyBlockPair A_065 B_081 126 1125899906842624 16 = some 55385469968535247300 := by decide +kernel
+theorem pair_066 : verifyBlockPair A_066 B_080 126 1125899906842624 16 = some 73786976294835285974 := by decide +kernel
+theorem pair_067 : verifyBlockPair A_067 B_079 126 1125899906842624 16 = some 73786976294836876606 := by decide +kernel
+theorem pair_068 : verifyBlockPair A_068 B_078 126 1125899906842624 16 = some 73735842352740779957 := by decide +kernel
+theorem pair_069 : verifyBlockPair A_069 B_077 126 1125899906842624 16 = some 72877819729440914548 := by decide +kernel
+
+end Erdos36UpperBound.DirectCert
+
+end
